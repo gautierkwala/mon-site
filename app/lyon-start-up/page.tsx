@@ -14,18 +14,26 @@ import { EMAIL, TELEPHONE_LISIBLE } from "@/lib/site";
  * navigation, et un pied de page compact porte les contacts et les mentions
  * legales.
  *
- * Elle reste discrete : le tarif qui y figure a ete negocie par Lyon Start Up
- * pour ses projets, il n'est pas le tarif public de Kwala. D'ou le
+ * Elle reste discrete : le tarif qui y figure a ete negocie pour les projets
+ * de cette promotion, il n'est pas le tarif public de Kwala. D'ou le
  * noindex/nofollow, l'absence du sitemap, du menu et de llms.txt.
+ *
+ * REGLE : Lyon Start Up est une association. Son nom et son logo ne doivent
+ * apparaitre nulle part sur cette page, A LA SEULE EXCEPTION du carrousel
+ * des partenaires en bas de page, ou le logo figure parmi les autres. Ni
+ * verrou « Kwala × Lyon Start Up » en en-tete ou en pied, ni co-signature du
+ * programme, ni tarif presente comme negocie par eux : une association ne
+ * deploie pas d'offres commerciales, et la page ne doit pas le laisser
+ * croire. Le public visé se designe donc par le lien, pas par leur nom.
  *
  * Volontairement PAS de Disallow dans robots.txt : un blocage empecherait
  * Google de lire la balise noindex, et l'URL pourrait rester indexee sans
  * qu'on puisse l'en faire sortir.
  */
 export const metadata: Metadata = {
-  title: "Kwala Sales Academy × Lyon Start Up | Kwala",
+  title: "Kwala Sales Academy | Kwala",
   description:
-    "Programme d’accélération commerciale de janvier à mars 2027, réservé à 8 projets de la promotion Lyon Start Up.",
+    "Programme d’accélération commerciale de janvier à mars 2027, réservé à 8 projets.",
   robots: { index: false, follow: false },
 };
 
@@ -36,10 +44,10 @@ const CHIFFRES = [
 ];
 
 const PARTENAIRES = [
-  { src: "/logos/lyon-start-up.png", alt: "Lyon Start Up", width: 134, height: 69 },
   { src: "/logos/h7.svg", alt: "H7", width: 50, height: 54 },
   { src: "/logos/reseau-entreprendre.png", alt: "Réseau Entreprendre", width: 98, height: 69 },
   { src: "/logos/la-french-tech.png", alt: "La French Tech", width: 62, height: 86 },
+  { src: "/logos/lyon-start-up.png", alt: "Lyon Start Up", width: 134, height: 69 },
   { src: "/logos/les-premieres.png", alt: "Les Premières", width: 93, height: 93 },
   { src: "/logos/sisuu.png", alt: "SISUU Entrepreneurs Studio", width: 235, height: 84 },
 ];
@@ -309,16 +317,6 @@ export default function LyonStartUp() {
               height={32}
               className="h-6 w-auto md:h-7"
             />
-            <span aria-hidden="true" className="font-asap text-lg text-onyx/35">
-              ×
-            </span>
-            <Image
-              src="/logos/lyon-start-up.png"
-              alt="Lyon Start Up"
-              width={134}
-              height={69}
-              className="h-8 w-auto md:h-10"
-            />
           </div>
           <Link
             href="#contact"
@@ -348,9 +346,7 @@ export default function LyonStartUp() {
             className={`${LARGEUR} relative grid gap-12 px-6 py-16 md:px-10 md:py-24 lg:grid-cols-[1.05fr_0.95fr] lg:items-center lg:gap-16`}
           >
             <div>
-              <p className={`${SURTITRE} text-wisteria`}>
-                Kwala Sales Academy × Lyon Start Up
-              </p>
+              <p className={`${SURTITRE} text-wisteria`}>Kwala Sales Academy</p>
               <p className="mt-2 font-dm-sans text-[15px] text-dust/70">
                 Janvier – mars 2027 · 8 projets
               </p>
@@ -360,8 +356,9 @@ export default function LyonStartUp() {
                 <span className="text-wisteria">vendre plus</span>
               </h1>
               <p className="mt-7 max-w-[520px] font-dm-sans text-[19px] leading-8 text-dust">
-                Un programme d’accélération commerciale imaginé entre Lyon Start
-                Up et Kwala, limité à 8 projets.
+                Le programme d’accélération commerciale de Kwala pour les
+                fondateurs qui doivent aller chercher leurs premiers clients.
+                Limité à 8 projets.
               </p>
               <div className="mt-9">
                 <Bouton />
@@ -556,8 +553,8 @@ export default function LyonStartUp() {
                   De janvier à mars 2027, limité à 8 projets
                 </h2>
                 <p className="mt-6 font-dm-sans text-[18px] leading-8 text-onyx">
-                  Le programme est réservé aux projets de la promotion Lyon
-                  Start Up en cours et aux alumni.
+                  Le programme est réservé aux projets qui ont reçu ce lien :
+                  une seule promotion, et 8 places à se partager.
                 </p>
               </div>
             </div>
@@ -769,7 +766,7 @@ export default function LyonStartUp() {
           <div className={LARGEUR}>
             <p className={`${SURTITRE} text-wisteria`}>Le tarif</p>
             <h2 className={`mt-4 ${TITRE_SOMBRE}`}>
-              Un tarif négocié par Lyon Start Up
+              Un tarif réservé à cette promotion
             </h2>
 
             <div className="mt-12 grid gap-8 rounded-2xl bg-wisteria px-7 py-10 md:px-12 md:py-12 lg:grid-cols-[auto_1fr] lg:items-center lg:gap-16">
@@ -792,7 +789,8 @@ export default function LyonStartUp() {
                   le troisième.
                 </p>
                 <p>
-                  Un tarif obtenu par Lyon Start Up, réservé à ses projets.
+                  Un tarif préférentiel, réservé aux projets qui ont reçu ce
+                  lien. Ce n’est pas le tarif public de Kwala.
                 </p>
                 <p className="font-medium text-onyx">
                   Offre valable pour toute signature avant le 20 décembre 2026.
@@ -920,16 +918,6 @@ export default function LyonStartUp() {
               width={120}
               height={32}
               className="h-7 w-auto brightness-0 invert"
-            />
-            <span aria-hidden="true" className="font-asap text-lg text-white/30">
-              ×
-            </span>
-            <Image
-              src="/logos/lyon-start-up.png"
-              alt="Lyon Start Up"
-              width={134}
-              height={69}
-              className="h-9 w-auto"
             />
           </div>
           <p className="font-dm-sans text-[15px] leading-7 text-dust/80">
