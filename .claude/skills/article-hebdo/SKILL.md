@@ -28,7 +28,7 @@ lui écrire à **gautier@kwala.fr** :
   automatique à chaque push. **`~/Desktop/Website26` et `~/Projets/Archives/*`
   sont de vieilles copies trompeuses : n'y touche jamais.**
 - La pile de sujets : `content/sujets-blog.md`.
-- La matière première : `/Users/gautiercolson/Documents/Kwala/Formation & Supports`.
+- La matière première : `/Users/gautiercolson/Library/CloudStorage/GoogleDrive-gautier@kwala.fr/Mon Drive/Kwala – Documents/Formation & Supports` (Drive pro, synchronisé par Google Drive pour ordinateur depuis le 05/12/2026 ; mets le chemin entre guillemets, il contient des espaces).
   Les supports utilisables sont les PDF d'atelier dans
   `Ressources (JAB, ateliers)/Ressources/PDF`. Extrais le texte avec `pypdf`.
 - Les auteurs et leurs domaines : `lib/auteurs.ts`.

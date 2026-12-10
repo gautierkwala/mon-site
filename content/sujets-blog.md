@@ -23,8 +23,8 @@ tout moment — la tâche suit l'ordre du fichier.
   `confiance-rendez-vous-commercial`
 - [x] 2026-11-26 — La scorecard de qualification : ce qu'il faut savoir avant
   d'envoyer une proposition (Gautier Colson) → `scorecard-de-qualification`
-- [ ] Le process de vente en quatre étapes : savoir à tout moment où en est un
-  deal — source : « le process de vente » — Gautier Colson
+- [x] 2026-12-10 — Le process de vente en quatre étapes : savoir à tout moment
+  où en est un deal (Jenny Tordjman) → `process-de-vente-b2b`
 - [ ] Créer l'urgence sans forcer : pourquoi « on en reparle en janvier » tue
   vos deals — sources : ateliers urgence et objections de fin d'année —
   Alexis Mignard
