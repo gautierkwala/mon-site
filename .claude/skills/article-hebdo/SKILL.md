@@ -56,8 +56,29 @@ Gabarit de référence : `content/blog/debut-rendez-vous-commercial.mdx`.
   grille de `/blog`, ou toutes les autres en ont une : c'est la grille qui
   parait cassee, pas la carte. Le champ avait ete declare facultatif ici, et
   les huit articles ecrits ensuite sont tous partis sans photo.
-  Choisis un visuel dans `public/blog/`, ou demande-le a Gautier avant de
-  publier. Renseigne aussi `imageAlt`, decrivant la scene, jamais le titre.
+  **Source des visuels : les photos d'atelier de Kwala, dans le Drive.**
+  Deux dossiers, prises par un photographe, avec de vrais participants :
+  - `1d5-dXIiinshZ2ZI52liVV2YSc-wM5DtL` — « Atelier Le Local v2 » (19 photos,
+    ateliers en salle, tableaux, echanges) : pour les sujets rendez-vous,
+    methode, posture.
+  - `1h3bQf-mbbs9e0_h4m906X5ozD9fLeJGv` — « Better Cold Call v2 » (21 photos,
+    casques, telephone, salle de prospection) : pour les sujets prospection.
+
+  Ne va pas chercher de photo de stock et n'en genere pas : les visuels du
+  blog montrent les vrais ateliers Kwala, et c'est ce qui fait leur valeur.
+  Verifie dans `public/blog/` qu'une photo n'a pas deja servi a un autre
+  article.
+
+  Telecharge avec le connecteur Drive, puis recadre en **1200x800 WebP**
+  (le format des visuels existants) avec `scripts/photo-blog.py` :
+
+      python3 scripts/photo-blog.py <source.jpg> public/blog/<slug>.webp [ancrage]
+
+  `ancrage` est la position verticale du recadrage, de 0 (haut) a 1 (bas),
+  0.40 par defaut. Sur une source en portrait, descends vers 0.30 : le
+  centre geometrique tombe sur le buste et coupe les tetes.
+
+  Renseigne aussi `imageAlt`, decrivant la scene, jamais le titre.
 - `import { FaqArticle } from "@/components/blog/FaqArticle";` après le
   frontmatter.
 - Une introduction qui pose le problème et contient un lien vers une page
