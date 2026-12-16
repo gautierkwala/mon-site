@@ -15,14 +15,22 @@ import { TEMOIGNAGES_FORMATION } from "@/lib/temoignages";
 
 const CHEMIN = "/formation-commerciale-lyon";
 
+// Le titre se qualifie par le FORMAT, pas par le public.
+//
+// Il disait « pour dirigeants et equipes B2B », soit l'union exacte des deux
+// pages soeurs (/coaching-dirigeants-lyon et /coaching-equipe-commerciale-lyon)
+// et de l'accueil, dont le titre porte deja « dirigeants et equipes » : quatre
+// URL sur les memes requetes, dont Google n'en retient qu'une. Ce qui distingue
+// vraiment cette page est son format declare — 42 heures en presentiel, en 6
+// modules — que le reste de la page met deja en avant, h1 et chapeau compris.
 export const metadata: Metadata = {
-  title: "Formation commerciale à Lyon pour dirigeants et équipes B2B | Kwala",
+  title: "Formation commerciale à Lyon : 42 heures en présentiel | Kwala",
   description:
     "Formation commerciale à Lyon en présentiel : 42 heures en 6 modules, pour des groupes de 5 à 15 personnes. Entraînement sur vos dossiers réels.",
   alternates: { canonical: CHEMIN },
   openGraph: {
     type: "website",
-    title: "Formation commerciale à Lyon pour dirigeants et équipes B2B | Kwala",
+    title: "Formation commerciale à Lyon : 42 heures en présentiel | Kwala",
     description:
       "Une formation commerciale en présentiel à Lyon, construite comme un entraînement sur vos dossiers réels.",
     url: CHEMIN,
