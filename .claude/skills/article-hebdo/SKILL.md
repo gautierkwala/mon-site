@@ -51,8 +51,13 @@ Gabarit de référence : `content/blog/debut-rendez-vous-commercial.mdx`.
 
 - Frontmatter : `title`, `slug`, `date` (le jeudi de publication), `author`,
   `tag` (« Techniques de vente », « Prospection » ou « Management commercial »),
-  `description` (une phrase, 150 à 200 caractères). **N'ajoute pas de champ
-  `image`** tant qu'aucune photo n'est disponible : le gabarit s'en passe.
+  `description` (une phrase, 150 à 200 caractères), et **`image`**.
+- **`image` est obligatoire.** Une carte sans photo laisse un trou dans la
+  grille de `/blog`, ou toutes les autres en ont une : c'est la grille qui
+  parait cassee, pas la carte. Le champ avait ete declare facultatif ici, et
+  les huit articles ecrits ensuite sont tous partis sans photo.
+  Choisis un visuel dans `public/blog/`, ou demande-le a Gautier avant de
+  publier. Renseigne aussi `imageAlt`, decrivant la scene, jamais le titre.
 - `import { FaqArticle } from "@/components/blog/FaqArticle";` après le
   frontmatter.
 - Une introduction qui pose le problème et contient un lien vers une page
