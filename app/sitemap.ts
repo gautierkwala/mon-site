@@ -35,6 +35,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly",
       priority: 0.9,
     },
+    // Information publique sur les formations (indicateur 1 du referentiel
+    // national qualite) : objectifs, prerequis, modalites, tarifs.
+    {
+      url: `${SITE_URL}/programmes`,
+      lastModified: new Date(),
+      changeFrequency: "yearly",
+      priority: 0.7,
+    },
     {
       url: `${SITE_URL}/blog`,
       // La liste bouge a chaque publication : on date sur l'article le plus

@@ -13,17 +13,20 @@ import { TELEPHONE, TELEPHONE_LISIBLE } from "@/lib/site";
  * objectifs, duree, modalites et delais d'acces, tarifs, contacts, methodes
  * mobilisees, modalites d'evaluation, accessibilite) figure dans les PDF.
  *
- * La page est volontairement discrete : noindex pour que les tarifs, ici en
- * clair comme dans les PDF, ne remontent pas dans les resultats de recherche,
- * follow pour que les liens restent suivis, absente du sitemap et du menu
- * principal. Elle n'est atteignable que depuis le pied de page et le bas des
- * pages d'offre.
+ * Elle est indexable. Elle a longtemps ete en noindex pour que les tarifs,
+ * ici en clair comme dans les PDF, ne remontent pas dans les resultats de
+ * recherche ; mais llms.txt affirmait par ailleurs que les programmes etaient
+ * « en libre acces sur le site », tarifs compris, sans que rien n'y mene. La
+ * transparence tarifaire est assumee des lors qu'on l'annonce : la page est
+ * donc indexee, dans le sitemap, et liee depuis llms.txt. Elle reste absente
+ * du menu principal, atteignable depuis le pied de page et le bas des pages
+ * d'offre.
  */
 export const metadata: Metadata = {
   title: "Programmes de formation | Kwala",
   description:
     "Programmes détaillés des formations commerciales Kwala : objectifs, prérequis, durée, modalités d’accès et accessibilité.",
-  robots: { index: false, follow: true },
+  alternates: { canonical: "/programmes" },
 };
 
 // Passe a true le jour ou le certificat est delivre. Tant qu'il vaut false,

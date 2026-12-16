@@ -37,7 +37,7 @@ export const QUESTIONS = [
   {
     question: "Comment se passe un premier contact ?",
     reponse:
-      "Par un échange avec un coach, sans engagement. Il sert à comprendre votre situation commerciale et à vérifier qu’un accompagnement est pertinent pour vous. Si ce n’est pas le cas, nous vous le disons.",
+      "Par un échange avec un coach. Il sert à comprendre votre situation commerciale et à vérifier qu’un accompagnement est pertinent pour vous. Si ce n’est pas le cas, nous vous le disons.",
   },
 ];
 

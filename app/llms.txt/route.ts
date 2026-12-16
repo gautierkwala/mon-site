@@ -40,7 +40,8 @@ ${CONVICTION} La méthode Kwala se déroule donc en quatre temps : ${QUATRE_TEMP
 
 - [Coaching commercial à Lyon pour dirigeants](${SITE_URL}/coaching-dirigeants-lyon) : accompagnement des dirigeants et entrepreneurs qui portent eux-mêmes le développement commercial
 - [Coaching commercial d'équipe à Lyon](${SITE_URL}/coaching-equipe-commerciale-lyon) : accompagnement des équipes commerciales B2B
-- [Formation commerciale à Lyon](${SITE_URL}/formation-commerciale-lyon) : formation en présentiel de 42 heures, en 6 modules, pour des groupes de 5 à 15 personnes. Les programmes détaillés, avec objectifs, prérequis, modalités et tarifs, sont en libre accès sur le site
+- [Formation commerciale à Lyon](${SITE_URL}/formation-commerciale-lyon) : formation en présentiel de 42 heures, en 6 modules, pour des groupes de 5 à 15 personnes
+- [Programmes de formation](${SITE_URL}/programmes) : les deux programmes détaillés, en libre accès, avec objectifs, prérequis, durée, modalités d'accès, tarifs et conditions d'accessibilité
 - [Blog](${SITE_URL}/blog) : ${posts.length} articles sur la vente B2B, la prospection et le management commercial
 
 ## Questions fréquentes
