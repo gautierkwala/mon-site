@@ -214,9 +214,13 @@ export default function FormationCommercialeLyon() {
         />
 
         <LienPageSoeur
-          question="Vous cherchez plutôt un accompagnement individuel ?"
-          libelle="Voir la page dédiée aux dirigeants"
-          href="/coaching-dirigeants-lyon"
+          liens={[
+            {
+              question: "Vous cherchez plutôt un accompagnement individuel ?",
+              libelle: "Voir la page dédiée aux dirigeants",
+              href: "/coaching-dirigeants-lyon",
+            },
+          ]}
         />
       </main>
       <Footer />

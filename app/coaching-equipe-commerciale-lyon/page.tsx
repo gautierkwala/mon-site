@@ -177,15 +177,18 @@ export default function CoachingEquipeCommercialeLyon() {
         />
 
         <LienPageSoeur
-          question="Vous développez votre activité seul ?"
-          libelle="Voir la page dédiée aux dirigeants"
-          href="/coaching-dirigeants-lyon"
-        />
-
-        <LienPageSoeur
-          question="Prérequis, objectifs, durée, modalités et accessibilité :"
-          libelle="programme détaillé de la formation"
-          href="/programmes"
+          liens={[
+            {
+              question: "Vous développez votre activité seul ?",
+              libelle: "Voir la page dédiée aux dirigeants",
+              href: "/coaching-dirigeants-lyon",
+            },
+            {
+              question: "Prérequis, objectifs, durée, modalités et accessibilité :",
+              libelle: "programme détaillé de la formation",
+              href: "/programmes",
+            },
+          ]}
         />
       </main>
       <Footer />
